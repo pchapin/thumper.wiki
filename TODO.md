@@ -149,10 +149,10 @@ Possible attributes include: the IP address of the client who made the request, 
 Server Web Access
 -----------------
 
-The server should allow an administrator with a web browser to access the server and view information about what the server has been doing (for example, a list of timestamps it has generated). This can be done using AWS... the Ada Web Server. AWS is a library that can be included in any Ada program that implements a web server inside that program. The package `Remote_Access` already exists, but it needs to be completed (and linked into the server
+The server should allow an administrator with a web browser to access the server and view information about what the server has been doing (for example, a list of timestamps it has generated). This can be done using [AWS](https://github.com/AdaCore/aws)... the Ada Web Server ([documentation](https://docs.adacore.com/live/wave/aws/html/aws_ug/index.html)). AWS is a library that can be included in any Ada program that implements a web server inside that program. The package `Remote_Access` already exists, but it needs to be completed (and linked into the server
 executable).
 
-AWS has a template based system to simplify creating consistent web sites. However, for this application we might not need to use it, which might be easier. At the most basic level, the administrator of the Thumper server should be able to fill out a form with a range of dates, and then view a list of timestamps created between those dates (AWS would have to retrieve that information from the database).
+AWS has a template based system to simplify creating consistent web sites. However, for this application we might not need to use it. At the most basic level, the administrator of the Thumper server should be able to fill out a form with a range of dates, and then view a list of timestamps created between those dates. AWS would have to retrieve that information from the database. Other interesting functionality could be imagined.
 
 <a name="SHA256"></a>
 SPARK Implementation of SHA256
